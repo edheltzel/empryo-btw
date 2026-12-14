@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "runtime": 3,
+  "minRuntime": 3,
+  "enabled": false,
+  "name": "BTW",
+  "description": "Ask Mito a side question without leaving the current chat.",
+  "fallbackText": "Type btw: <question> or btw: duck <question> for talk only.",
+  "commands": [
+    {
+      "name": "btw",
+      "desc": "Side question in a lite lane by default; include “duck” or “ducky” in the question for talk-only.",
+      "prompt": "btw:"
+    }
+  ]
+}
